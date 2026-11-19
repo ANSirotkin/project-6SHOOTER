@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dflvudov2mpbx"]
+
+[ext_resource type="Texture2D" uid="uid://bww45h2bu2nu2" path="res://assets/art/sprites/Weapons.png" id="1_kr1wx"]
+[ext_resource type="Texture2D" uid="uid://cdc3j5rtyt4kj" path="res://assets/art/sprites/People.png" id="2_amnbx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4v7s"]
+atlas = ExtResource("1_kr1wx")
+region = Rect2(21, 102, 7, 7)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kr1wx"]
+atlas = ExtResource("2_amnbx")
+region = Rect2(2, 121, 7, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(6, 8)
+
+[node name="Hunter" type="CharacterBody2D" unique_id=1166252713]
+
+[node name="GunController" type="Node2D" parent="." unique_id=1983113932]
+
+[node name="GunPivot" type="Node2D" parent="GunController" unique_id=1258403489]
+
+[node name="Sprite2D" type="Sprite2D" parent="GunController/GunPivot" unique_id=752551578]
+texture = SubResource("AtlasTexture_g4v7s")
+offset = Vector2(8, 0)
+
+[node name="Muzzle" type="Marker2D" parent="GunController/GunPivot/Sprite2D" unique_id=1322556626]
+position = Vector2(11, -1)
+gizmo_extents = 0.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1305977358]
+texture = SubResource("AtlasTexture_kr1wx")
+region_rect = Rect2(1353, 599, 12, 12)
+region_filter_clip_enabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1489040971]
+shape = SubResource("RectangleShape2D_g4v7s")
