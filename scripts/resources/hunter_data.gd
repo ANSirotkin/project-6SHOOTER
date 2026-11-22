@@ -4,11 +4,11 @@ class_name HunterData
 @export var display_name : String
 @export var icon : Texture2D
 
-@export var move_speed : int = 50
-@export var max_health : int = 100
+@export var move_speed : float = 50.0
+@export var max_health : float = 100.0
 
 @export var dash_count : int = 2
-@export var dash_recharge_speed : float = 1.0
+@export var dash_recharge_time : float = 1.0
 @export var dash_distance : float = 20.0
 @export var dash_duration : float = 0.2
 

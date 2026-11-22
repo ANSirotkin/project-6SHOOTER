@@ -21,11 +21,11 @@ size = Vector2(6, 8)
 [node name="GunPivot" type="Node2D" parent="GunController" unique_id=1258403489]
 
 [node name="Sprite2D" type="Sprite2D" parent="GunController/GunPivot" unique_id=752551578]
+position = Vector2(8, 0)
 texture = SubResource("AtlasTexture_g4v7s")
-offset = Vector2(8, 0)
 
 [node name="Muzzle" type="Marker2D" parent="GunController/GunPivot/Sprite2D" unique_id=1322556626]
-position = Vector2(11, -1)
+position = Vector2(3, -1)
 gizmo_extents = 0.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1305977358]
