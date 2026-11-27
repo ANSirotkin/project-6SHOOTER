@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BulletData" format=3 uid="uid://dq7ka2osqylje"]
+
+[ext_resource type="Script" uid="uid://dp5qgbmww6l4d" path="res://scripts/resources/bullet_data.gd" id="1_cdgm4"]
+[ext_resource type="Resource" uid="uid://cchkfxfteovgx" path="res://resources/casings/casing_basic.tres" id="1_n0oo4"]
+[ext_resource type="Resource" uid="uid://dcc3r75afluf7" path="res://resources/projectiles/projectile_basic.tres" id="2_6d86c"]
+
+[resource]
+script = ExtResource("1_cdgm4")
+projectile_data = ExtResource("2_6d86c")
+casing_data = ExtResource("1_n0oo4")
+metadata/_custom_type_script = "uid://dp5qgbmww6l4d"

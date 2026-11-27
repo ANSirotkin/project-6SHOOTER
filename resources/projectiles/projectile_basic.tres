@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ProjectileData" format=3 uid="uid://dcc3r75afluf7"]
+
+[ext_resource type="Script" uid="uid://bnptckohndp8m" path="res://scripts/resources/projectile_data.gd" id="1_ayi66"]
+[ext_resource type="Texture2D" uid="uid://drcanmix42hya" path="res://assets/atlases/projectile_basic_sprite.tres" id="1_h447q"]
+
+[resource]
+script = ExtResource("1_ayi66")
+display_name = "Basic"
+sprite = ExtResource("1_h447q")
+combat_sprite = ExtResource("1_h447q")
+speed = 200.0
+metadata/_custom_type_script = "uid://bnptckohndp8m"

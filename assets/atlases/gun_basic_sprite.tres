@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://dd5hvekc617dm"]
+
+[ext_resource type="Texture2D" uid="uid://bww45h2bu2nu2" path="res://assets/art/sprites/Weapons.png" id="1_rbqli"]
+
+[resource]
+atlas = ExtResource("1_rbqli")
+region = Rect2(21, 102, 7, 7)

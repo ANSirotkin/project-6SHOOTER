@@ -1,17 +1,22 @@
 extends Area2D
 class_name Bullet
 
+@onready var sprite := $Sprite2D
+
 var bullet_data : BulletData
 var ctx : ShotContext
 var velocity : Vector2
+var proj_texture : Texture2D
 
 func setup(d: BulletData, c: ShotContext, dir: Vector2) -> void:
 	bullet_data = d
 	ctx = c
 	velocity = dir * d.projectile_data.speed
 	rotation = dir.angle()
+	proj_texture = d.projectile_data.combat_sprite
 	
 func _ready() -> void:
+	sprite.texture = proj_texture
 	body_entered.connect(_on_hit)
 	get_tree().create_timer(2.0).timeout.connect(queue_free)
 

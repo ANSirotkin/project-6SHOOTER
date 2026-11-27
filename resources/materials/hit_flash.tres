@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://blgi3w3ifvlum"]
+
+[ext_resource type="Shader" uid="uid://dlbv0smwxwhdg" path="res://assets/shaders/hit_flash.gdshader" id="1_bi68g"]
+
+[resource]
+shader = ExtResource("1_bi68g")
+shader_parameter/flash_color = Color(1, 1, 1, 1)

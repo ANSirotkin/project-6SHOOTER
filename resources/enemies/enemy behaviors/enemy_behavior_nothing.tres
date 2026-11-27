@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="EnemyBehavior" format=3 uid="uid://bhutubkqy2pmj"]
+
+[ext_resource type="Script" uid="uid://cuh3youvxx16l" path="res://scripts/resources/enemy_behavior.gd" id="1_j7ff5"]
+
+[resource]
+script = ExtResource("1_j7ff5")
+metadata/_custom_type_script = "uid://cuh3youvxx16l"

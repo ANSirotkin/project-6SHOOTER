@@ -4,6 +4,7 @@ class_name Hunter
 @export var hunter_data : HunterData
 
 @onready var gun_controller : GunController = $GunController
+@onready var sprite : Sprite2D = $Sprite2D
 
 enum MoveState {AUTO, DASHING}
 var move_state := MoveState.AUTO
@@ -19,6 +20,7 @@ var _max_dash_charges : int
 func _ready() -> void:
 	_max_dash_charges = hunter_data.dash_count
 	_dash_charges = _max_dash_charges
+	sprite.texture = hunter_data.sprite
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("dash"):
@@ -60,6 +62,7 @@ func _physics_process(delta: float) -> void:
 				invulnerable = false
 				move_state = MoveState.AUTO
 	
+	sprite.flip_h = gun_controller.aim_dir.x < 0.0
 	move_and_slide()
 
 func _movement_brain() -> Vector2:

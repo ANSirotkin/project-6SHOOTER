@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cl0fgrn46bn2q"]
+
+[ext_resource type="Script" uid="uid://bgglan3tvkfjs" path="res://scripts/resources/enemy_data.gd" id="1_bswg0"]
+[ext_resource type="Resource" uid="uid://bhutubkqy2pmj" path="res://resources/enemies/enemy behaviors/enemy_behavior_nothing.tres" id="1_g68xd"]
+[ext_resource type="Texture2D" uid="uid://c4egnh05duod1" path="res://assets/atlases/enemy_dummy_sprite.tres" id="2_fk22f"]
+
+[resource]
+script = ExtResource("1_bswg0")
+display_name = "Dummy"
+sprite = ExtResource("2_fk22f")
+behavior = ExtResource("1_g68xd")
+metadata/_custom_type_script = "uid://bgglan3tvkfjs"

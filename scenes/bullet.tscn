@@ -1,18 +1,16 @@
 [gd_scene format=3 uid="uid://df6wypgw87iyo"]
 
-[ext_resource type="Texture2D" uid="uid://brau3hu11ulrn" path="res://assets/art/sprites/Misc-Future.png" id="1_mkf8s"]
+[ext_resource type="Script" uid="uid://dk1p7dk1ki52u" path="res://scripts/combat/bullet.gd" id="1_mkf8s"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(4, 5)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_g4v7s"]
-atlas = ExtResource("1_mkf8s")
-region = Rect2(11, 63, 3, 4)
-
 [node name="Bullet" type="Area2D" unique_id=1083543541]
+script = ExtResource("1_mkf8s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2081428021]
+rotation = 1.5707964
 shape = SubResource("RectangleShape2D_yf5fn")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2022465448]
-texture = SubResource("AtlasTexture_g4v7s")
+rotation = 1.5707964

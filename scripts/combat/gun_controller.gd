@@ -11,7 +11,7 @@ class_name GunController
 
 @export var aim_turn_speed : float = 20.0
 
-var _aim_dir : Vector2 = Vector2.RIGHT
+var aim_dir : Vector2 = Vector2.RIGHT
 var _target : Node2D
 
 func _fire_interval() -> float:
@@ -38,6 +38,9 @@ func load_cylinder(bullets: Array[BulletData]) -> void:
 	chamber_index = 0
 	carry.clear()
 	state = State.IDLE
+
+func _ready() -> void:
+	gun_sprite.texture = gun_data.sprite
 	
 func _process(delta: float) -> void:
 	_update_aim(delta)
@@ -57,7 +60,7 @@ func _process(delta: float) -> void:
 				state = State.IDLE
 			
 			var to_target := global_position.direction_to(_target.global_position)
-			if _aim_dir.dot(to_target) < 0.98:
+			if aim_dir.dot(to_target) < 0.98:
 				return
 				
 			_fire(target)
@@ -94,12 +97,12 @@ func _fire(target : Node2D) -> void:
 	ctx.roll_crit()
 	carry = ctx.carry
 	
-	var base_dir := _aim_dir
+	var base_dir := aim_dir
 	var dir := base_dir.rotated(deg_to_rad(randf_range(-_spread(), _spread())))
 	var bullet := bullet_scene.instantiate()
+	bullet.setup(bullet_data, ctx, dir)
 	get_tree().current_scene.add_child(bullet)
 	bullet.global_position = muzzle.global_position
-	bullet.setup(bullet_data, ctx, dir)
 	Events.shot_fired.emit(chamber_index, ctx)
 	
 func _find_target() -> Node2D:
@@ -119,7 +122,8 @@ func _update_aim(delta: float) -> void:
 	
 	if _target:
 		var desired := global_position.direction_to(_target.global_position)
-		_aim_dir = _aim_dir.slerp(desired, clampf(aim_turn_speed * delta, 0.0, 1.0))
+		aim_dir = aim_dir.slerp(desired, clampf(aim_turn_speed * delta, 0.0, 1.0))
 	
-	gun_pivot.rotation = _aim_dir.angle()
-	gun_sprite.flip_v = _aim_dir.x < 0.0
+	gun_pivot.rotation = aim_dir.angle()
+	gun_sprite.flip_v = aim_dir.x < 0.0
+	gun_sprite.offset.y = -1 if aim_dir.x < 0.0 else 1

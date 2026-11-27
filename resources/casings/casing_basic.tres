@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CasingData" format=3 uid="uid://cchkfxfteovgx"]
+
+[ext_resource type="Script" uid="uid://c3p2tb4sgmnw8" path="res://scripts/resources/casing_data.gd" id="1_j7btl"]
+[ext_resource type="Texture2D" uid="uid://brau3hu11ulrn" path="res://assets/art/sprites/Misc-Future.png" id="2_2u2sn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2u2sn"]
+atlas = ExtResource("2_2u2sn")
+region = Rect2(1, 63, 3, 6)
+
+[resource]
+script = ExtResource("1_j7btl")
+display_name = "Basic"
+sprite = SubResource("AtlasTexture_2u2sn")
+metadata/_custom_type_script = "uid://c3p2tb4sgmnw8"

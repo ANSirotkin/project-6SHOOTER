@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="GunData" format=3 uid="uid://dn2g2vqxxxftn"]
+
+[ext_resource type="Script" uid="uid://et6vh35rm5ap" path="res://scripts/resources/gun_data.gd" id="1_8pttm"]
+[ext_resource type="Texture2D" uid="uid://dd5hvekc617dm" path="res://assets/atlases/gun_basic_sprite.tres" id="2_tt73m"]
+
+[resource]
+script = ExtResource("1_8pttm")
+display_name = "Basic"
+sprite = ExtResource("2_tt73m")
+metadata/_custom_type_script = "uid://et6vh35rm5ap"

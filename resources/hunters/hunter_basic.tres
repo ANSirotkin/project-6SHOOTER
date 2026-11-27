@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="HunterData" format=3 uid="uid://b00gapt8t3wi8"]
+
+[ext_resource type="Script" uid="uid://ccgol6w0xm617" path="res://scripts/resources/hunter_data.gd" id="1_8tjtq"]
+[ext_resource type="Texture2D" uid="uid://064rkojrnw0x" path="res://assets/atlases/hunter_basic_sprite.tres" id="2_cytub"]
+
+[resource]
+script = ExtResource("1_8tjtq")
+display_name = "Basic"
+sprite = ExtResource("2_cytub")
+preferred_distance = 100.0
+metadata/_custom_type_script = "uid://ccgol6w0xm617"
